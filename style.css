@@ -79,6 +79,7 @@ header {
 
 header img {
   border-radius: 0;
+  filter: brightness(0) invert(1); /* render teal logo mark as white on teal header */
   width: 120px;
 }
 
