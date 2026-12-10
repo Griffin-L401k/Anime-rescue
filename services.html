@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -39,11 +40,13 @@
         <li>Complete a conversation with a placement coordinator and schedule a meet-and-greet.</li>
         <li>Finalize adoption paperwork, microchip registration, and post-adoption check-in support.</li>
       </ol>
+      <button type="button" class="interest-btn" data-interest="adoption" aria-pressed="false">+ Add to My Interests</button>
     </section>
 
     <section id="foster" aria-labelledby="foster-heading" class="card">
       <h2 id="foster-heading">Foster Program Overview</h2>
       <p>Fostering bridges the gap between intake and adoption, especially for puppies, kittens, senior pets, and animals recovering from medical care or shelter stress. Twin Cities Animal Rescue provides food, crates, supplies, and veterinary coverage while foster caregivers offer daily love and socialization.</p>
+      <button type="button" class="interest-btn" data-interest="foster" aria-pressed="false">+ Add to My Interests</button>
     </section>
 
     <section id="volunteer" aria-labelledby="volunteer-heading" class="card">
@@ -53,6 +56,14 @@
         <li><strong>Transport &amp; Logistics Volunteers:</strong> Assist with safe local rides to veterinary appointments, foster homes, and community events.</li>
         <li><strong>Community &amp; Event Ambassadors:</strong> Represent the rescue at adoption showcases, supply drives, and neighborhood outreach tables.</li>
       </ul>
+      <button type="button" class="interest-btn" data-interest="volunteer" aria-pressed="false">+ Add to My Interests</button>
+    </section>
+
+    <section aria-labelledby="interests-heading" class="card interests-summary">
+      <h2 id="interests-heading">My Interests</h2>
+      <p>Save the programs you're interested in so our team knows where to follow up, and so your Get Involved form is pre-filled for you.</p>
+      <p id="interests-empty-message">You haven't saved any interests yet. Use the buttons above to add one.</p>
+      <ul id="interests-summary-list"></ul>
     </section>
 
     <section aria-labelledby="spotlight-heading" class="card media-section">

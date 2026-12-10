@@ -228,6 +228,103 @@ video {
   border-radius: var(--radius);
 }
 
+/* ---------- Interactive feature: My Interests ---------- */
+.interest-btn {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-teal-dark);
+  background-color: #ffffff;
+  border: 2px solid var(--color-teal-dark);
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  margin-top: 0.75rem;
+  cursor: pointer;
+}
+
+.interest-btn:hover,
+.interest-btn:focus {
+  background-color: var(--color-cream);
+}
+
+.interest-btn.is-saved {
+  color: #ffffff;
+  background-color: var(--color-teal);
+  border-color: var(--color-teal);
+}
+
+.interests-summary ul {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.interests-summary li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: var(--color-cream);
+  border: 1px solid #e7ded2;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+}
+
+.remove-interest-btn {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--color-coral);
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+}
+
+.remove-interest-btn:hover,
+.remove-interest-btn:focus {
+  color: #c75c38;
+}
+
+#interests-empty-message {
+  margin: 0.75rem 0 0;
+  font-style: italic;
+}
+
+/* ---------- Form validation feedback ---------- */
+.field-error {
+  color: var(--color-coral);
+  font-size: 0.85rem;
+  min-height: 1.1em;
+}
+
+input.has-error,
+select.has-error,
+textarea.has-error {
+  border-color: var(--color-coral);
+  outline: 2px solid var(--color-coral);
+  outline-offset: 1px;
+}
+
+.prefill-note {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--color-teal-dark);
+  margin: -0.25rem 0 0.5rem;
+}
+
+.form-success-message {
+  color: var(--color-teal-dark);
+  background-color: #e4f2ef;
+  border: 1px solid var(--color-teal);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+}
+
 /* ---------- Footer ---------- */
 footer {
   background-color: var(--color-teal-dark);

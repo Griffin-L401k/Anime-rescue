@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -31,16 +32,20 @@
     </section>
 
     <section class="card">
-      <form action="#" method="post">
+      <p id="form-success-message" class="form-success-message" hidden>Thanks! Your inquiry has been submitted and our coordinator team will follow up soon.</p>
+
+      <form action="#" method="post" novalidate>
         <fieldset>
           <legend>Contact Information</legend>
           <div class="form-row">
             <label for="full-name">Full Name:</label>
-            <input type="text" id="full-name" name="fullName" required minlength="2" placeholder="Enter your full name">
+            <input type="text" id="full-name" name="fullName" required minlength="2" placeholder="Enter your full name" aria-describedby="full-name-error">
+            <span id="full-name-error" class="field-error" role="alert"></span>
           </div>
           <div class="form-row">
             <label for="email-address">Email Address:</label>
-            <input type="email" id="email-address" name="email" required placeholder="you@example.com">
+            <input type="email" id="email-address" name="email" required placeholder="you@example.com" aria-describedby="email-address-error">
+            <span id="email-address-error" class="field-error" role="alert"></span>
           </div>
         </fieldset>
 
@@ -48,22 +53,26 @@
           <legend>Interest, Availability &amp; Pet Experience</legend>
           <div class="form-row">
             <label for="interest-type">How would you like to get involved?</label>
-            <select id="interest-type" name="interestType" required>
+            <select id="interest-type" name="interestType" required aria-describedby="interest-type-error">
               <option value="">-- Please select an option --</option>
               <option value="volunteer">Volunteer</option>
               <option value="foster">Foster</option>
               <option value="adoption">Adoption Information</option>
             </select>
+            <p id="prefill-note" class="prefill-note" hidden></p>
+            <span id="interest-type-error" class="field-error" role="alert"></span>
           </div>
 
           <div class="form-row">
             <label for="availability">Availability (days, evenings, or weekends):</label>
-            <input type="text" id="availability" name="availability" required minlength="3" placeholder="e.g., Weekends and Tuesday evenings">
+            <input type="text" id="availability" name="availability" required minlength="3" placeholder="e.g., Weekends and Tuesday evenings" aria-describedby="availability-error">
+            <span id="availability-error" class="field-error" role="alert"></span>
           </div>
 
           <div class="form-row">
             <label for="pet-experience">Experience with Pets:</label>
-            <textarea id="pet-experience" name="petExperience" rows="4" required placeholder="Share any prior experience with dogs, cats, fostering, or volunteering"></textarea>
+            <textarea id="pet-experience" name="petExperience" rows="4" required placeholder="Share any prior experience with dogs, cats, fostering, or volunteering" aria-describedby="pet-experience-error"></textarea>
+            <span id="pet-experience-error" class="field-error" role="alert"></span>
           </div>
 
           <div class="form-row">
